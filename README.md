@@ -1,0 +1,2 @@
+# Nameguesser
+CommitScriptsThatAreCrimes
